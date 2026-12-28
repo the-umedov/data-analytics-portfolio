@@ -22,7 +22,7 @@ Bajarilgach ⬜ o'rniga ✅ qo'ying.
 
 | Sana | Mavzu | Holat |
 |---|---|---|
-| [2026-12-11](kunlik-mashqlar/2026-12-11/README.md) | | ⬜ |
+| [2026-12-11](kunlik-mashqlar/2026-12-11/README.md) | | ✅ |
 | [2026-12-12](kunlik-mashqlar/2026-12-12/README.md) | | ⬜ |
 | [2026-12-13](kunlik-mashqlar/2026-12-13/README.md) | | ⬜ |
 | [2026-12-14](kunlik-mashqlar/2026-12-14/README.md) | | ⬜ |
