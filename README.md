@@ -1,6 +1,14 @@
 # Data Analytics Portfolio
 
-Ma'lumotlar tahlilini o'rganish: kunlik mashqlar va loyihalar.
+Fozil Umedovning ma'lumotlar tahlili bo'yicha portfoliosi: Excel, SQL va Python'dagi kunlik mashqlar hamda loyihalar.
+
+*Data analytics portfolio: daily exercises and projects in Excel, SQL and Python (in Uzbek).*
+
+## Loyihalar
+
+| Loyiha | Savol | Holat |
+|---|---|---|
+| [Hududlar bo'yicha sof tushum](loyihalar) | 2015-2024 yillarda qaysi hududlarda tushum eng tez o'sgan? | Jarayonda |
 
 ## Papkalar
 
@@ -16,9 +24,7 @@ Ma'lumotlar tahlilini o'rganish: kunlik mashqlar va loyihalar.
 | [loyihalar](loyihalar) | Portfolio loyihalari |
 | [datasets](datasets) | Mashq uchun ma'lumotlar |
 
-## Kunlik jadval
-
-Bajarilgach ⬜ o'rniga ✅ qo'ying.
+## Bajarilgan mashqlar
 
 | Sana | Mavzu | Holat |
 |---|---|---|
@@ -26,22 +32,32 @@ Bajarilgach ⬜ o'rniga ✅ qo'ying.
 | [2026-12-12](kunlik-mashqlar/2026-12-12/README.md) | SQL: SELECT, WHERE, ORDER BY | ✅ |
 | [2026-12-13](kunlik-mashqlar/2026-12-13/README.md) | pandas: groupby, SQL va Excel bilan solishtirish | ✅ |
 | [2026-12-14](kunlik-mashqlar/2026-12-14/README.md) | Statistika: o'rtacha va mediana | ✅ |
-| [2026-12-15](kunlik-mashqlar/2026-12-15/README.md) | | ⬜ |
-| [2026-12-16](kunlik-mashqlar/2026-12-16/README.md) | | ⬜ |
-| [2026-12-17](kunlik-mashqlar/2026-12-17/README.md) | | ⬜ |
-| [2026-12-18](kunlik-mashqlar/2026-12-18/README.md) | | ⬜ |
-| [2026-12-19](kunlik-mashqlar/2026-12-19/README.md) | | ⬜ |
-| [2026-12-20](kunlik-mashqlar/2026-12-20/README.md) | | ⬜ |
-| [2026-12-21](kunlik-mashqlar/2026-12-21/README.md) | | ⬜ |
-| [2026-12-22](kunlik-mashqlar/2026-12-22/README.md) | | ⬜ |
-| [2026-12-23](kunlik-mashqlar/2026-12-23/README.md) | | ⬜ |
-| [2026-12-24](kunlik-mashqlar/2026-12-24/README.md) | | ⬜ |
-| [2026-12-25](kunlik-mashqlar/2026-12-25/README.md) | | ⬜ |
-| [2026-12-26](kunlik-mashqlar/2026-12-26/README.md) | | ⬜ |
-| [2026-12-27](kunlik-mashqlar/2026-12-27/README.md) | | ⬜ |
-| [2026-12-28](kunlik-mashqlar/2026-12-28/README.md) | | ⬜ |
-| [2026-12-29](kunlik-mashqlar/2026-12-29/README.md) | | ⬜ |
-| [2026-12-30](kunlik-mashqlar/2026-12-30/README.md) | | ⬜ |
-| [2026-12-31](kunlik-mashqlar/2026-12-31/README.md) | | ⬜ |
 
-Yangi kun uchun `kunlik-mashqlar/_shablon` papkasidan nusxa oling.
+Kunlik mashqlardagi savdo jadvallari o'ylab topilgan, haqiqiy savdo ma'lumoti emas.
+
+<details>
+<summary>Rejadagi mashqlar</summary>
+
+| Sana | Mavzu | Holat |
+|---|---|---|
+| [2026-12-15](kunlik-mashqlar/2026-12-15/README.md) | matplotlib: ustunli grafiklar | ⬜ |
+| [2026-12-16](kunlik-mashqlar/2026-12-16/README.md) | Loyiha README'si | ⬜ |
+| [2026-12-17](kunlik-mashqlar/2026-12-17/README.md) | Excel: pivot jadval | ⬜ |
+| [2026-12-18](kunlik-mashqlar/2026-12-18/README.md) | Power BI: bitta sahifada uchta vizual | ⬜ |
+| [2026-12-19](kunlik-mashqlar/2026-12-19/README.md) | SQL: AVG, ORDER BY, LIMIT | ⬜ |
+| [2026-12-20](kunlik-mashqlar/2026-12-20/README.md) | SQL: JOIN va LEFT JOIN | ⬜ |
+| [2026-12-21](kunlik-mashqlar/2026-12-21/README.md) | Statistika: standart og'ish va z-ball | ⬜ |
+| [2026-12-22](kunlik-mashqlar/2026-12-22/README.md) | pandas: oylik trend va o'sish foizi | ⬜ |
+| [2026-12-23](kunlik-mashqlar/2026-12-23/README.md) | matplotlib: chiziqli grafik | ⬜ |
+| [2026-12-24](kunlik-mashqlar/2026-12-24/README.md) | Yakuniy loyiha README | ⬜ |
+| [2026-12-25](kunlik-mashqlar/2026-12-25/README.md) |  | ⬜ |
+| [2026-12-26](kunlik-mashqlar/2026-12-26/README.md) |  | ⬜ |
+| [2026-12-27](kunlik-mashqlar/2026-12-27/README.md) |  | ⬜ |
+| [2026-12-28](kunlik-mashqlar/2026-12-28/README.md) |  | ⬜ |
+| [2026-12-29](kunlik-mashqlar/2026-12-29/README.md) |  | ⬜ |
+| [2026-12-30](kunlik-mashqlar/2026-12-30/README.md) |  | ⬜ |
+| [2026-12-31](kunlik-mashqlar/2026-12-31/README.md) |  | ⬜ |
+
+Yangi kun uchun `kunlik-mashqlar/_shablon` papkasidan nusxa olinadi.
+
+</details>

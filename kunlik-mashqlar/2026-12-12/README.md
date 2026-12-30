@@ -21,7 +21,3 @@
 | Toshkentning 100 dan katta savdolari yig'indisi | 260 |
 
 - Eng katta 3 ta savdoning 2 tasi Toshkentda.
-
-## Qiyin bo'lgan joyi
-
--
