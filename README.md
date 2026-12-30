@@ -23,9 +23,9 @@ Bajarilgach ⬜ o'rniga ✅ qo'ying.
 | Sana | Mavzu | Holat |
 |---|---|---|
 | [2026-12-11](kunlik-mashqlar/2026-12-11/README.md) | Excel: SUMIF, COUNTIF, SUMIFS | ✅ |
-| [2026-12-12](kunlik-mashqlar/2026-12-12/README.md) | | ⬜ |
-| [2026-12-13](kunlik-mashqlar/2026-12-13/README.md) | | ⬜ |
-| [2026-12-14](kunlik-mashqlar/2026-12-14/README.md) | | ⬜ |
+| [2026-12-12](kunlik-mashqlar/2026-12-12/README.md) | SQL: SELECT, WHERE, ORDER BY | ✅ |
+| [2026-12-13](kunlik-mashqlar/2026-12-13/README.md) | pandas: groupby, SQL va Excel bilan solishtirish | ✅ |
+| [2026-12-14](kunlik-mashqlar/2026-12-14/README.md) | Statistika: o'rtacha va mediana | ✅ |
 | [2026-12-15](kunlik-mashqlar/2026-12-15/README.md) | | ⬜ |
 | [2026-12-16](kunlik-mashqlar/2026-12-16/README.md) | | ⬜ |
 | [2026-12-17](kunlik-mashqlar/2026-12-17/README.md) | | ⬜ |
