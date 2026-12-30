@@ -23,3 +23,7 @@
 - Savdo har oy o'sdi: oktyabrda 260, noyabrda 315, dekabrda 390 mln so'm.
 - Toshkent jami savdo bo'yicha birinchi: 965 dan 480 mln so'm.
 - Odatiy savdo ham Toshkentda katta: mediana 135, Samarqandda 95, Buxoroda 70 mln so'm.
+
+## Qiyin bo'lgan joyi
+
+- Grafiklarni tasvirlash, chunki bu bilan hali ko'p ishlamaganman.

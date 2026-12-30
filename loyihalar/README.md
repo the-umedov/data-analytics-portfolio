@@ -1,5 +1,9 @@
 # Loyihalar
 
+## Hududlar bo'yicha savdo tahlili (mashq, jarayonda)
+
+O'ylab topilgan 10 ta savdo asosida hududlarni solishtirish: [hududlar-savdo](hududlar-savdo/README.md).
+
 ## Hududlar bo'yicha sof tushum, 2015-2024 (jarayonda)
 
 **Savol:** 2015-2024 yillarda qaysi hududlarda sof tushum eng tez o'sgan?

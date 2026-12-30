@@ -1,20 +1,17 @@
 # Kun: 2026-12-16
 
-**Mavzu:**
-**Yo'nalish:** Excel / SQL / Python / Statistika / Vizualizatsiya / Power BI / Portfolio
+**Mavzu:** Loyiha README'si, birinchi variant
+**Yo'nalish:** Portfolio
 
 ## Vazifa
 
-(Kunlik darsdagi mashqni shu yerga ko'chiring)
+15-dekabrdagi grafiklar asosida loyiha README'sini yozish: savol, ma'lumot, vositalar, natija, xulosa va keyingi qadam.
 
 ## Yechim
 
-(Kod, formula yoki fayl nomi. Fayllarni shu papkaga qo'ying)
+[Hududlar bo'yicha savdo tahlili](../../loyihalar/hududlar-savdo/README.md)
 
 ## Natija va xulosa
 
--
-
-## Qiyin bo'lgan joyi
-
--
+- Toshkent jami savdo (480 mln so'm) va mediana (135 mln so'm) bo'yicha birinchi.
+- Keyingi qadam: oylar bo'yicha o'sish foizi.
