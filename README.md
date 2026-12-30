@@ -32,6 +32,7 @@ Fozil Umedovning ma'lumotlar tahlili bo'yicha portfoliosi: Excel, SQL va Python'
 | [2026-12-12](kunlik-mashqlar/2026-12-12/README.md) | SQL: SELECT, WHERE, ORDER BY | ✅ |
 | [2026-12-13](kunlik-mashqlar/2026-12-13/README.md) | pandas: groupby, SQL va Excel bilan solishtirish | ✅ |
 | [2026-12-14](kunlik-mashqlar/2026-12-14/README.md) | Statistika: o'rtacha va mediana | ✅ |
+| [2026-12-15](kunlik-mashqlar/2026-12-15/README.md) | matplotlib: ustunli grafiklar | ✅ |
 
 Kunlik mashqlardagi savdo jadvallari o'ylab topilgan, haqiqiy savdo ma'lumoti emas.
 
@@ -40,7 +41,6 @@ Kunlik mashqlardagi savdo jadvallari o'ylab topilgan, haqiqiy savdo ma'lumoti em
 
 | Sana | Mavzu | Holat |
 |---|---|---|
-| [2026-12-15](kunlik-mashqlar/2026-12-15/README.md) | matplotlib: ustunli grafiklar | ⬜ |
 | [2026-12-16](kunlik-mashqlar/2026-12-16/README.md) | Loyiha README'si | ⬜ |
 | [2026-12-17](kunlik-mashqlar/2026-12-17/README.md) | Excel: pivot jadval | ⬜ |
 | [2026-12-18](kunlik-mashqlar/2026-12-18/README.md) | Power BI: bitta sahifada uchta vizual | ⬜ |
