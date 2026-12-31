@@ -35,6 +35,7 @@ Fozil Umedovning ma'lumotlar tahlili bo'yicha portfoliosi: Excel, SQL va Python'
 | [2026-12-14](kunlik-mashqlar/2026-12-14/README.md) | Statistika: o'rtacha va mediana | ✅ |
 | [2026-12-15](kunlik-mashqlar/2026-12-15/README.md) | matplotlib: ustunli grafiklar | ✅ |
 | [2026-12-16](kunlik-mashqlar/2026-12-16/README.md) | Loyiha README'si | ✅ |
+| [2026-12-17](kunlik-mashqlar/2026-12-17/README.md) | Excel: pivot jadval | ✅ |
 
 Kunlik mashqlardagi savdo jadvallari o'ylab topilgan, haqiqiy savdo ma'lumoti emas.
 
@@ -43,7 +44,6 @@ Kunlik mashqlardagi savdo jadvallari o'ylab topilgan, haqiqiy savdo ma'lumoti em
 
 | Sana | Mavzu | Holat |
 |---|---|---|
-| [2026-12-17](kunlik-mashqlar/2026-12-17/README.md) | Excel: pivot jadval | ⬜ |
 | [2026-12-18](kunlik-mashqlar/2026-12-18/README.md) | Power BI: bitta sahifada uchta vizual | ⬜ |
 | [2026-12-19](kunlik-mashqlar/2026-12-19/README.md) | SQL: AVG, ORDER BY, LIMIT | ⬜ |
 | [2026-12-20](kunlik-mashqlar/2026-12-20/README.md) | SQL: JOIN va LEFT JOIN | ⬜ |
@@ -51,13 +51,13 @@ Kunlik mashqlardagi savdo jadvallari o'ylab topilgan, haqiqiy savdo ma'lumoti em
 | [2026-12-22](kunlik-mashqlar/2026-12-22/README.md) | pandas: oylik trend va o'sish foizi | ⬜ |
 | [2026-12-23](kunlik-mashqlar/2026-12-23/README.md) | matplotlib: chiziqli grafik | ⬜ |
 | [2026-12-24](kunlik-mashqlar/2026-12-24/README.md) | Yakuniy loyiha README | ⬜ |
-| [2026-12-25](kunlik-mashqlar/2026-12-25/README.md) |  | ⬜ |
-| [2026-12-26](kunlik-mashqlar/2026-12-26/README.md) |  | ⬜ |
-| [2026-12-27](kunlik-mashqlar/2026-12-27/README.md) |  | ⬜ |
-| [2026-12-28](kunlik-mashqlar/2026-12-28/README.md) |  | ⬜ |
-| [2026-12-29](kunlik-mashqlar/2026-12-29/README.md) |  | ⬜ |
-| [2026-12-30](kunlik-mashqlar/2026-12-30/README.md) |  | ⬜ |
-| [2026-12-31](kunlik-mashqlar/2026-12-31/README.md) |  | ⬜ |
+| [2026-12-25](kunlik-mashqlar/2026-12-25/README.md) | Sof tushum loyihasi: o'sish hisobi | ⬜ |
+| [2026-12-26](kunlik-mashqlar/2026-12-26/README.md) | Sof tushum loyihasi: grafiklar | ⬜ |
+| [2026-12-27](kunlik-mashqlar/2026-12-27/README.md) | Sof tushum loyihasi: xulosa | ⬜ |
+| [2026-12-28](kunlik-mashqlar/2026-12-28/README.md) | Power BI: ma'lumotni ulash va tozalash | ⬜ |
+| [2026-12-29](kunlik-mashqlar/2026-12-29/README.md) | Power BI: model va DAX | ⬜ |
+| [2026-12-30](kunlik-mashqlar/2026-12-30/README.md) | Power BI: sof tushum dashboardi | ⬜ |
+| [2026-12-31](kunlik-mashqlar/2026-12-31/README.md) | Yakuniy portfolio README'si | ⬜ |
 
 Yangi kun uchun `kunlik-mashqlar/_shablon` papkasidan nusxa olinadi.
 
