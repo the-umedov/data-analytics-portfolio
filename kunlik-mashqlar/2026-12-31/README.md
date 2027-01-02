@@ -1,20 +1,16 @@
 # Kun: 2026-12-31
 
-**Mavzu:**
-**Yo'nalish:** Excel / SQL / Python / Statistika / Vizualizatsiya / Power BI / Portfolio
+**Mavzu:** Yakuniy portfolio README'si
+**Yo'nalish:** Portfolio
 
 ## Vazifa
 
-(Kunlik darsdagi mashqni shu yerga ko'chiring)
+Asosiy sahifani tartibga keltirish: loyihalar, mashqlar va konspektlar bir joydan topilsin.
 
 ## Yechim
 
-(Kod, formula yoki fayl nomi. Fayllarni shu papkaga qo'ying)
+[README.md](../../README.md)
 
 ## Natija va xulosa
 
--
-
-## Qiyin bo'lgan joyi
-
--
+2 ta loyiha va 17 ta mashq to'ldirildi. Power BI mashqlari (18, 28-30-dekabr) rejada qoldi.

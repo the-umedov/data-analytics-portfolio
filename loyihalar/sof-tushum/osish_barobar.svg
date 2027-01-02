@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="547.87pt" height="337.71pt" viewBox="0 0 547.87 337.71" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="figure_1">
+<g id="patch_1">
+<path d="M 0 337.71 
+L 547.87 337.71 
+L 547.87 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+</g>
+<g id="axes_1">
+<g id="patch_2">
+<path d="M 150.07 299.51 
+L 540.67 299.51 
+L 540.67 22.31 
+L 150.07 22.31 
+z
+" style="fill: #ffffff"/>
+</g>
+<g id="patch_3">
+<path d="M 150.07 286.91 
+L 185.38 286.91 
+L 185.38 272.30 
+L 150.07 272.30 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_4">
+<path d="M 150.07 268.65 
+L 198.89 268.65 
+L 198.89 254.04 
+L 150.07 254.04 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_5">
+<path d="M 150.07 250.39 
+L 204.46 250.39 
+L 204.46 235.78 
+L 150.07 235.78 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_6">
+<path d="M 150.07 232.13 
+L 236.15 232.13 
+L 236.15 217.52 
+L 150.07 217.52 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_7">
+<path d="M 150.07 213.87 
+L 250.74 213.87 
+L 250.74 199.26 
+L 150.07 199.26 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_8">
+<path d="M 150.07 195.61 
+L 253.72 195.61 
+L 253.72 181.00 
+L 150.07 181.00 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_9">
+<path d="M 150.07 177.35 
+L 274.04 177.35 
+L 274.04 162.74 
+L 150.07 162.74 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_10">
+<path d="M 150.07 159.09 
+L 280.83 159.09 
+L 280.83 144.48 
+L 150.07 144.48 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_11">
+<path d="M 150.07 140.83 
+L 304.35 140.83 
+L 304.35 126.22 
+L 150.07 126.22 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_12">
+<path d="M 150.07 122.57 
+L 307.42 122.57 
+L 307.42 107.96 
+L 150.07 107.96 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_13">
+<path d="M 150.07 104.30 
+L 338.84 104.30 
+L 338.84 89.70 
+L 150.07 89.70 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_14">
+<path d="M 150.07 86.04 
+L 402.40 86.04 
+L 402.40 71.43 
+L 150.07 71.43 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_15">
+<path d="M 150.07 67.78 
+L 424.57 67.78 
+L 424.57 53.17 
+L 150.07 53.17 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="patch_16">
+<path d="M 150.07 49.52 
+L 492.09 49.52 
+L 492.09 34.91 
+L 150.07 34.91 
+z
+" clip-path="url(#p2cbd9b7fef)" style="fill: #1f77b4"/>
+</g>
+<g id="matplotlib.axis_1">
+<g id="xtick_1">
+<g id="line2d_1">
+<defs>
+<path id="m7c966097ee" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+</defs>
+<g>
+<use xlink:href="#m7c966097ee" x="150.07" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_1">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="150.07" y="314.11" transform="rotate(-0 150.07 314.11)">0.0</text>
+</g>
+</g>
+<g id="xtick_2">
+<g id="line2d_2">
+<g>
+<use xlink:href="#m7c966097ee" x="196.57" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_2">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="196.57" y="314.11" transform="rotate(-0 196.57 314.11)">2.5</text>
+</g>
+</g>
+<g id="xtick_3">
+<g id="line2d_3">
+<g>
+<use xlink:href="#m7c966097ee" x="243.07" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_3">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="243.07" y="314.11" transform="rotate(-0 243.07 314.11)">5.0</text>
+</g>
+</g>
+<g id="xtick_4">
+<g id="line2d_4">
+<g>
+<use xlink:href="#m7c966097ee" x="289.57" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_4">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="289.57" y="314.11" transform="rotate(-0 289.57 314.11)">7.5</text>
+</g>
+</g>
+<g id="xtick_5">
+<g id="line2d_5">
+<g>
+<use xlink:href="#m7c966097ee" x="336.07" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_5">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="336.07" y="314.11" transform="rotate(-0 336.07 314.11)">10.0</text>
+</g>
+</g>
+<g id="xtick_6">
+<g id="line2d_6">
+<g>
+<use xlink:href="#m7c966097ee" x="382.57" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_6">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="382.57" y="314.11" transform="rotate(-0 382.57 314.11)">12.5</text>
+</g>
+</g>
+<g id="xtick_7">
+<g id="line2d_7">
+<g>
+<use xlink:href="#m7c966097ee" x="429.07" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_7">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="429.07" y="314.11" transform="rotate(-0 429.07 314.11)">15.0</text>
+</g>
+</g>
+<g id="xtick_8">
+<g id="line2d_8">
+<g>
+<use xlink:href="#m7c966097ee" x="475.57" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_8">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="475.57" y="314.11" transform="rotate(-0 475.57 314.11)">17.5</text>
+</g>
+</g>
+<g id="xtick_9">
+<g id="line2d_9">
+<g>
+<use xlink:href="#m7c966097ee" x="522.07" y="299.51" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_9">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="522.07" y="314.11" transform="rotate(-0 522.07 314.11)">20.0</text>
+</g>
+</g>
+<g id="text_10">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="345.37" y="328.11" transform="rotate(-0 345.37 328.11)">2024-yil tushumi 2015-yilga nisbatan, barobar</text>
+</g>
+</g>
+<g id="matplotlib.axis_2">
+<g id="ytick_1">
+<g id="line2d_10">
+<defs>
+<path id="m0eae881000" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+</defs>
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="279.61" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_11">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="283.41" transform="rotate(-0 143.07 283.41)">Surkhandarya region</text>
+</g>
+</g>
+<g id="ytick_2">
+<g id="line2d_11">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="261.35" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_12">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="265.15" transform="rotate(-0 143.07 265.15)">Syrdarya region</text>
+</g>
+</g>
+<g id="ytick_3">
+<g id="line2d_12">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="243.09" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_13">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="246.89" transform="rotate(-0 143.07 246.89)">Kashkadarya region</text>
+</g>
+</g>
+<g id="ytick_4">
+<g id="line2d_13">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="224.83" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_14">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="228.63" transform="rotate(-0 143.07 228.63)">Fergana region</text>
+</g>
+</g>
+<g id="ytick_5">
+<g id="line2d_14">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="206.57" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_15">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="210.36" transform="rotate(-0 143.07 210.36)">Bukhara region</text>
+</g>
+</g>
+<g id="ytick_6">
+<g id="line2d_15">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="188.30" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_16">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="192.10" transform="rotate(-0 143.07 192.10)">Khorezm region</text>
+</g>
+</g>
+<g id="ytick_7">
+<g id="line2d_16">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="170.04" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_17">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="173.84" transform="rotate(-0 143.07 173.84)">Republic of Karakalpakstan</text>
+</g>
+</g>
+<g id="ytick_8">
+<g id="line2d_17">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="151.78" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_18">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="155.58" transform="rotate(-0 143.07 155.58)">Tashkent region</text>
+</g>
+</g>
+<g id="ytick_9">
+<g id="line2d_18">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="133.52" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_19">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="137.32" transform="rotate(-0 143.07 137.32)">Andijan region</text>
+</g>
+</g>
+<g id="ytick_10">
+<g id="line2d_19">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="115.26" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_20">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="119.06" transform="rotate(-0 143.07 119.06)">Namangan region</text>
+</g>
+</g>
+<g id="ytick_11">
+<g id="line2d_20">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="97.00" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_21">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="100.80" transform="rotate(-0 143.07 100.80)">Samarkand region</text>
+</g>
+</g>
+<g id="ytick_12">
+<g id="line2d_21">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="78.74" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_22">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="82.54" transform="rotate(-0 143.07 82.54)">Tashkent city</text>
+</g>
+</g>
+<g id="ytick_13">
+<g id="line2d_22">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="60.48" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_23">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="64.28" transform="rotate(-0 143.07 64.28)">Navoi region</text>
+</g>
+</g>
+<g id="ytick_14">
+<g id="line2d_23">
+<g>
+<use xlink:href="#m0eae881000" x="150.07" y="42.22" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_24">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="143.07" y="46.02" transform="rotate(-0 143.07 46.02)">Jizzakh region</text>
+</g>
+</g>
+</g>
+<g id="line2d_24">
+<path d="M 328.98 299.51 
+L 328.98 22.31 
+" clip-path="url(#p2cbd9b7fef)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #808080; stroke-width: 1.5"/>
+</g>
+<g id="patch_17">
+<path d="M 150.07 299.51 
+L 150.07 22.31 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_18">
+<path d="M 540.67 299.51 
+L 540.67 22.31 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_19">
+<path d="M 150.07 299.51 
+L 540.67 299.51 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_20">
+<path d="M 150.07 22.31 
+L 540.67 22.31 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="text_25">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="188.38" y="282.21" transform="rotate(-0 188.38 282.21)">1.9</text>
+</g>
+<g id="text_26">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="201.89" y="263.95" transform="rotate(-0 201.89 263.95)">2.6</text>
+</g>
+<g id="text_27">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="207.46" y="245.68" transform="rotate(-0 207.46 245.68)">2.9</text>
+</g>
+<g id="text_28">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="239.15" y="227.42" transform="rotate(-0 239.15 227.42)">4.6</text>
+</g>
+<g id="text_29">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="253.74" y="209.16" transform="rotate(-0 253.74 209.16)">5.4</text>
+</g>
+<g id="text_30">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="256.72" y="190.90" transform="rotate(-0 256.72 190.90)">5.6</text>
+</g>
+<g id="text_31">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="277.04" y="172.64" transform="rotate(-0 277.04 172.64)">6.7</text>
+</g>
+<g id="text_32">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="283.83" y="154.38" transform="rotate(-0 283.83 154.38)">7.0</text>
+</g>
+<g id="text_33">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="307.35" y="136.12" transform="rotate(-0 307.35 136.12)">8.3</text>
+</g>
+<g id="text_34">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="310.42" y="117.86" transform="rotate(-0 310.42 117.86)">8.5</text>
+</g>
+<g id="text_35">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="341.84" y="99.60" transform="rotate(-0 341.84 99.60)">10.1</text>
+</g>
+<g id="text_36">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="405.40" y="81.34" transform="rotate(-0 405.40 81.34)">13.6</text>
+</g>
+<g id="text_37">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="427.57" y="63.08" transform="rotate(-0 427.57 63.08)">14.8</text>
+</g>
+<g id="text_38">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="495.09" y="44.82" transform="rotate(-0 495.09 44.82)">18.4</text>
+</g>
+<g id="text_39">
+<text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #808080" x="332.70" y="285.09" transform="rotate(-0 332.70 285.09)">respublika: 9,6</text>
+</g>
+<g id="text_40">
+<text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="345.37" y="16.31" transform="rotate(-0 345.37 16.31)">Jizzax viloyatida tushum eng tez o'sgan: 18 barobar</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="p2cbd9b7fef">
+<rect x="150.07" y="22.31" width="390.6" height="277.2"/>
+</clipPath>
+</defs>
+</svg>

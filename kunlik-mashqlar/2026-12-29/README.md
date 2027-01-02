@@ -1,20 +1,12 @@
 # Kun: 2026-12-29
 
-**Mavzu:**
-**Yo'nalish:** Excel / SQL / Python / Statistika / Vizualizatsiya / Power BI / Portfolio
+**Mavzu:** Model va DAX
+**Yo'nalish:** Power BI
+**Holat:** rejada
 
 ## Vazifa
 
-(Kunlik darsdagi mashqni shu yerga ko'chiring)
-
-## Yechim
-
-(Kod, formula yoki fayl nomi. Fayllarni shu papkaga qo'ying)
-
-## Natija va xulosa
-
--
-
-## Qiyin bo'lgan joyi
-
--
+1. Yillar uchun alohida jadval yaratib, asosiy jadval bilan bog'lash.
+2. `Jami tushum = SUM(tushum[Tushum])` o'lchovini yozish.
+3. Oldingi yilga nisbatan o'sish va hudud ulushi uchun o'lchov yozish.
+4. Tekshirish: Toshkent shahrining 2024-yildagi ulushi 51,4% chiqishi kerak.

@@ -1,20 +1,18 @@
 # Kun: 2026-12-26
 
-**Mavzu:**
-**Yo'nalish:** Excel / SQL / Python / Statistika / Vizualizatsiya / Power BI / Portfolio
+**Mavzu:** Sof tushum loyihasi: grafiklar
+**Yo'nalish:** Vizualizatsiya / Python
 
 ## Vazifa
 
-(Kunlik darsdagi mashqni shu yerga ko'chiring)
+O'sish va Toshkent shahri ulushi uchun grafik chizish.
 
 ## Yechim
 
-(Kod, formula yoki fayl nomi. Fayllarni shu papkaga qo'ying)
+[tahlil.ipynb](../../loyihalar/sof-tushum/tahlil.ipynb), 5-7-kataklar
 
 ## Natija va xulosa
 
--
+![O'sish](../../loyihalar/sof-tushum/osish_barobar.svg)
 
-## Qiyin bo'lgan joyi
-
--
+![Toshkent ulushi](../../loyihalar/sof-tushum/toshkent_ulushi.svg)

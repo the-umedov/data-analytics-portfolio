@@ -1,20 +1,16 @@
 # Kun: 2026-12-27
 
-**Mavzu:**
-**Yo'nalish:** Excel / SQL / Python / Statistika / Vizualizatsiya / Power BI / Portfolio
+**Mavzu:** Sof tushum loyihasi: xulosa
+**Yo'nalish:** Portfolio
 
 ## Vazifa
 
-(Kunlik darsdagi mashqni shu yerga ko'chiring)
+Loyiha README'sini yozish: savol, manba, topilmalar va cheklovlar.
 
 ## Yechim
 
-(Kod, formula yoki fayl nomi. Fayllarni shu papkaga qo'ying)
+[sof-tushum](../../loyihalar/sof-tushum/README.md)
 
 ## Natija va xulosa
 
--
-
-## Qiyin bo'lgan joyi
-
--
+Loyiha yakunlandi. Keyingi qadam Power BI hisoboti.

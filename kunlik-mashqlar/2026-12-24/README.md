@@ -1,20 +1,16 @@
 # Kun: 2026-12-24
 
-**Mavzu:**
-**Yo'nalish:** Excel / SQL / Python / Statistika / Vizualizatsiya / Power BI / Portfolio
+**Mavzu:** Loyiha README'sining yakuniy varianti
+**Yo'nalish:** Portfolio
 
 ## Vazifa
 
-(Kunlik darsdagi mashqni shu yerga ko'chiring)
+16-dekabrda boshlangan loyiha README'sini 19-23-dekabr natijalari bilan to'ldirish.
 
 ## Yechim
 
-(Kod, formula yoki fayl nomi. Fayllarni shu papkaga qo'ying)
+[Hududlar bo'yicha savdo tahlili](../../loyihalar/hududlar-savdo/README.md)
 
 ## Natija va xulosa
 
--
-
-## Qiyin bo'lgan joyi
-
--
+Loyihaga reja bajarilishi, oylik o'sish va odatdan tashqari savdolar tekshiruvi qo'shildi.

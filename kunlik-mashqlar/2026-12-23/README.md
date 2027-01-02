@@ -1,20 +1,20 @@
 # Kun: 2026-12-23
 
-**Mavzu:**
-**Yo'nalish:** Excel / SQL / Python / Statistika / Vizualizatsiya / Power BI / Portfolio
+**Mavzu:** Chiziqli grafik
+**Yo'nalish:** Vizualizatsiya / Python
 
 ## Vazifa
 
-(Kunlik darsdagi mashqni shu yerga ko'chiring)
+22-dekabrdagi oylik natijani chiziqli grafikda ko'rsatish.
 
 ## Yechim
 
-(Kod, formula yoki fayl nomi. Fayllarni shu papkaga qo'ying)
+[savdo_line_chart.ipynb](savdo_line_chart.ipynb)
+
+Ma'lumot: [datasets/savdo.csv](../../datasets/savdo.csv), o'ylab topilgan mashq jadvali, summa mln so'mda.
 
 ## Natija va xulosa
 
--
+![Oylik savdo](oylik_trend.svg)
 
-## Qiyin bo'lgan joyi
-
--
+Vaqt bo'yicha o'zgarish uchun chiziqli grafik qulay, hududlarni solishtirish uchun esa ustunli grafik. O'q noldan boshlandi, aks holda o'sish aslidan kattaroq ko'rinadi.
